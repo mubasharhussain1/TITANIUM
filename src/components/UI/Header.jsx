@@ -27,10 +27,6 @@ export default function Header() {
     try {
       await i18n.changeLanguage(languageCode);
       setLanguageDropdownOpen(false);
-      // Force a small delay to ensure language is fully loaded
-      setTimeout(() => {
-        window.location.reload();
-      }, 100);
     } catch (error) {
       console.error('Error changing language:', error);
     }

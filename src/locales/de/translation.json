@@ -271,15 +271,15 @@
     "infoCards": {
       "address": {
         "title": "Adresse",
-        "value": "Köhnstr. 40, 90478 Nürnberg, Deutschland"
+        "value": "Bahnhofsplatz 9, 90443 Nürnberg, Deutschland"
       },
       "phone": {
         "title": "Rufen Sie uns an",
-        "value": "+49 30 12345678"
+        "value": "+49 163 2364605"
       },
       "email": {
         "title": "Senden Sie uns eine E-Mail",
-        "value": "info@titaniumengineeringpm.com"
+        "value": "info@titaniumpm.com"
       }
       },
       "form": {
@@ -375,12 +375,13 @@
   "footer": {
     "companyName": "TITANIUM",
     "companyDescription": "Bei Titanium Engineering Project Management bringen wir praktische Erfahrung im Bauwesen in Ihre Projekte ein. Von der Terminplanung und Baustellenkoordination bis hin zur Dokumentation und Behördenabstimmung - wir behandeln jedes Detail mit Präzision.",
+    "tagline": "Professionelle Ingenieur-Projektmanagement-Dienstleistungen in ganz Deutschland.",
     "contact": {
       "title": "Kontaktinformationen"
     },
     "address": {
-      "street": "Köhnstr. 40",
-      "city": "90478 Nürnberg",
+      "street": "Bahnhofsplatz 9",
+      "city": "90443 Nürnberg",
       "country": "Deutschland"
     },
     "phoneLabel": "Telefon:",
@@ -412,7 +413,7 @@
         "Impressum"
       ]
     },
-    "copyright": "© Copyright www.titaniumengineeringpm.com  Alle Rechte vorbehalten",
+    "copyright": "© Copyright https://titaniumpm.com/  Alle Rechte vorbehalten",
     "scrollToTop": "Nach oben scrollen"
   }
 }

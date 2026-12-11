@@ -9,10 +9,10 @@ import { NavLink } from 'react-router-dom';
 
 // Static data for social links (icons and hrefs)
 const staticSocialLinks = [
-  { href: '#', icon: FaTwitter },
-  { href: '#', icon: FaFacebookF },
-  { href: '#', icon: FaInstagram },
-  { href: '#', icon: FaLinkedinIn },
+  { href: 'https://x.com/Titanium_PM', icon: FaTwitter },
+  { href: 'https://www.facebook.com/titaniumpm', icon: FaFacebookF },
+  { href: 'https://www.instagram.com/titanium_pm/', icon: FaInstagram },
+  { href: 'https://www.linkedin.com/company/titanium-engineering-project-management/', icon: FaLinkedinIn },
 ];
 
 const Footer = () => {
@@ -74,11 +74,11 @@ const Footer = () => {
               />
             </NavLink>
             <p className="text-sm text-gray-900 leading-relaxed mb-4">
-              Professional engineering project management services across Germany.
+              {t('footer.tagline')}
             </p>
             <div className="flex space-x-2">
               {socialLinks.map((social) => (
-                <a key={social.label} href={social.href} aria-label={social.label} className="w-9 h-9 bg-white border border-gray-300 rounded flex items-center justify-center text-[#B49562] hover:bg-[#B49562] hover:text-white hover:border-[#B49562] transition-all duration-300 shadow-sm">
+                <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" aria-label={social.label} className="w-9 h-9 bg-white border border-gray-300 rounded flex items-center justify-center text-[#B49562] hover:bg-[#B49562] hover:text-white hover:border-[#B49562] transition-all duration-300 shadow-sm">
                   <social.icon className="w-4 h-4" />
                 </a>
               ))}
@@ -96,10 +96,10 @@ const Footer = () => {
               </p>
               <div className="space-y-1">
                 <p className="text-gray-900">
-                  <span className="font-semibold text-gray-800">{t('footer.phoneLabel')}</span> +49 176 62499547
+                  <span className="font-semibold text-gray-800">{t('footer.phoneLabel')}</span> +49 163 2364605
                 </p>
                 <p className="text-gray-600">
-                  <span className="font-semibold text-gray-800">{t('footer.emailLabel')}</span> info@titaniumengineeringpm.com
+                  <span className="font-semibold text-gray-800">{t('footer.emailLabel')}</span> info@titaniumpm.com
                 </p>
               </div>
             </div>

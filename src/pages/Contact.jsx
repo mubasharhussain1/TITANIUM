@@ -35,7 +35,7 @@ const ContactPage = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              {/* --- 1. UPDATED GERMAN ADDRESS (MUNICH) --- */}
+              {/* --- 1. UPDATED GERMAN ADDRESS (NÜRNBERG) --- */}
               <InfoCard icon={<FiMapPin className="h-6 w-6" />} title={t('pages.contact.infoCards.address.title')}>
                 <p>{t('pages.contact.infoCards.address.value')}</p>
               </InfoCard>
@@ -77,12 +77,12 @@ const ContactPage = () => {
             >
               {/* --- 2. UPDATED GOOGLE MAP FOR NÜRNBERG --- */}
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2570.123456789!2d11.077348315648!3d49.452102979223!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479f57b8b8b8b8b8%3A0x123456789abcdef!2sK%C3%B6hnstr.%2040%2C%2090478%20N%C3%BCrnberg%2C%20Germany!5e0!3m2!1sen!2sus!4v1695649528115!5m2!1sen!2sus"
+                src="https://maps.google.com/maps?q=Bahnhofsplatz%209,%2090443%20N%C3%BCrnberg,%20Germany&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 className="w-full h-full border-0 rounded-2xl shadow-xl min-h-[400px]"
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Google Maps Location - Nürnberg, Germany"
+                title="Google Maps Location - Bahnhofsplatz 9, 90443 Nürnberg, Germany"
               ></iframe>
               {/* --- NÜRNBERG MAP END --- */}
             </motion.div>
