@@ -248,7 +248,7 @@
     "infoCards": {
       "address": {
         "title": "Adres",
-        "value": "Bahnhofsplatz 9, 90443 Nürnberg, Deutschland"
+        "value": "Bahnhofstraße 2, 90402 Nürnberg, Deutschland"
       },
       "phone": {
         "title": "Bizi Arayın",
@@ -266,7 +266,10 @@
           "subject": "Konu",
           "message": "Mesaj"
         },
-        "submitButton": "Mesaj Gönder"
+        "submitButton": "Mesaj Gönder",
+        "sending": "Gönderiliyor...",
+        "success": "Teşekkürler! Mesajınız başarıyla gönderildi.",
+        "error": "Bir şeyler ters gitti. Lütfen daha sonra tekrar deneyin."
       }
     },
     "blog": {
@@ -357,8 +360,8 @@
       "title": "İletişim Bilgileri"
     },
     "address": {
-      "street": "Bahnhofsplatz 9",
-      "city": "90443 Nürnberg",
+      "street": "Bahnhofstraße 2",
+      "city": "90402 Nürnberg",
       "country": "Almanya"
     },
     "phoneLabel": "Telefon:",

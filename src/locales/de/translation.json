@@ -271,7 +271,7 @@
     "infoCards": {
       "address": {
         "title": "Adresse",
-        "value": "Bahnhofsplatz 9, 90443 Nürnberg, Deutschland"
+        "value": "Bahnhofstraße 2, 90402 Nürnberg, Deutschland"
       },
       "phone": {
         "title": "Rufen Sie uns an",
@@ -289,7 +289,10 @@
           "subject": "Betreff",
           "message": "Nachricht"
         },
-        "submitButton": "Nachricht senden"
+        "submitButton": "Nachricht senden",
+        "sending": "Wird gesendet...",
+        "success": "Vielen Dank! Ihre Nachricht wurde erfolgreich gesendet.",
+        "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut."
       }
     },
     "blog": {
@@ -380,8 +383,8 @@
       "title": "Kontaktinformationen"
     },
     "address": {
-      "street": "Bahnhofsplatz 9",
-      "city": "90443 Nürnberg",
+      "street": "Bahnhofstraße 2",
+      "city": "90402 Nürnberg",
       "country": "Deutschland"
     },
     "phoneLabel": "Telefon:",

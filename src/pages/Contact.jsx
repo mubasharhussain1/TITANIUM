@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next'; // 1. Import hook
 
@@ -20,6 +20,13 @@ const InfoCard = ({ icon, title, children }) => (
 
 const ContactPage = () => {
   const { t } = useTranslation(); // 2. Initialize hook
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    setSubmitted(true);
+    e.target.reset();
+  };
 
   return (
     <main className="bg-gray-200">
@@ -77,12 +84,12 @@ const ContactPage = () => {
             >
               {/* --- 2. UPDATED GOOGLE MAP FOR NÜRNBERG --- */}
               <iframe
-                src="https://maps.google.com/maps?q=Bahnhofsplatz%209,%2090443%20N%C3%BCrnberg,%20Germany&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=Bahnhofstra%C3%9Fe%202,%2090402%20N%C3%BCrnberg,%20Germany&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 className="w-full h-full border-0 rounded-2xl shadow-xl min-h-[400px]"
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Google Maps Location - Bahnhofsplatz 9, 90443 Nürnberg, Germany"
+                title="Google Maps Location - Bahnhofstraße 2, 90402 Nürnberg, Germany"
               ></iframe>
               {/* --- NÜRNBERG MAP END --- */}
             </motion.div>
@@ -94,7 +101,7 @@ const ContactPage = () => {
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.7, delay: 0.2 }}
             >
-              <form action="#" method="post" className="space-y-6 flex flex-col h-full">
+              <form onSubmit={handleSubmit} className="space-y-6 flex flex-col h-full">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <input type="text" name="name" className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#90692E] focus:border-transparent transition" placeholder={t('pages.contact.form.placeholders.name')} required />
                   <input type="email" name="email" className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#90692E] focus:border-transparent transition" placeholder={t('pages.contact.form.placeholders.email')} required />
@@ -105,8 +112,13 @@ const ContactPage = () => {
                 <div className="flex-grow">
                   <textarea name="message" rows="6" className="w-full h-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#90692E] focus:border-transparent transition" placeholder={t('pages.contact.form.placeholders.message')} required></textarea>
                 </div>
+                {submitted && (
+                  <p className="text-green-600 text-sm font-medium text-center">
+                    {t('pages.contact.form.success')}
+                  </p>
+                )}
                 <div className="text-center">
-                  <button type="submit" className="bg-[#90692E] text-white font-bold py-3 px-8 rounded-full hover:bg-[#d8ba67] transition-colors duration-300">{t('pages.contact.form.submitButton')}</button>
+                  <button type="submit" className="bg-[#90692E] text-white font-bold py-3 px-8 rounded-full hover:bg-[#d8ba67] transition-colors duration-300 cursor-pointer">{t('pages.contact.form.submitButton')}</button>
                 </div>
               </form>
             </motion.div>
